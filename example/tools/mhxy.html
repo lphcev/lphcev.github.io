@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://lphcev.github.io/raxly-library/plugins/mdb-ui-kit/9.3.0/css/mdb.min.css" />
+  </head>
+  <body data-mdb-theme="dark">
+    <div class="container py-5">
+      <div class="d-flex flex-column gap-4">
+        <h2 class="mb-0">梦幻工具 v1.0</h2>
+        <div class="row">
+          <div class="col">
+            <div class="form-outline" data-mdb-input-init>
+              <input type="text" id="a" class="form-control" />
+              <label class="form-label" for="a">每点售价</label>
+            </div>
+          </div>
+          <div class="col">
+            <div class="form-outline" data-mdb-input-init>
+              <input type="text" id="b" class="form-control" />
+              <label class="form-label" for="b">寄售点数</label>
+            </div>
+          </div>
+          <div class="col">
+            <div class="form-outline" data-mdb-input-init>
+              <input type="text" id="c" class="form-control" />
+              <label class="form-label" for="c">金砖单价</label>
+            </div>
+          </div>
+          <div class="col">
+            <button type="button" id="btn" class="btn btn-primary" data-mdb-ripple-init>提交</button>
+          </div>
+        </div>
+        <h2 class="mb-0">清单</h2>
+        <hr class="my-0" />
+        <div id="result"></div>
+      </div>
+    </div>
+    <script src="https://lphcev.github.io/raxly-library/plugins/mdb-ui-kit/9.3.0/js/mdb.umd.min.js"></script>
+    <script>
+      const btn = document.getElementById('btn')
+      const a = document.getElementById('a')
+      const b = document.getElementById('b')
+      const c = document.getElementById('c')
+      const result = document.getElementById('result')
+
+      a.value = 16000
+      b.value = 2000
+      c.value = 0.06
+
+      btn.addEventListener('click', () => {
+        const av = Number(a.value)
+        const bv = Number(b.value)
+        const cv = Number(c.value)
+        const dv = av * bv
+        const ev = 0.05
+        const fv = (dv / 10000 * cv * (1 - ev)).toFixed(2)
+        const gv = (fv - bv / 10).toFixed(2)
+
+        result.innerHTML =
+          `出售梦幻币: ${dv.toLocaleString('en-US')}<br>手续费: ${ev * 100}%<br>结算金额 (约): ${fv}<br><span class="text-info fs-4 fw-bold">收益: ${gv}</span>`
+      })
+    </script>
+  </body>
+</html>
