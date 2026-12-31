@@ -1,0 +1,1 @@
+import{_ as t,o as s,c as e,a6 as i}from"./chunks/framework.DLK2DXH9.js";const k=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"README.md","filePath":"README.md"}'),n={name:"README.md"};function l(r,a,h,d,o,p){return s(),e("div",null,[...a[0]||(a[0]=[i("",8)])])}const m=t(n,[["render",l]]);export{k as __pageData,m as default};
