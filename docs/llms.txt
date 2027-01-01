@@ -27,12 +27,12 @@ My great project tagline
 - [列表渲染](/docs/front/vue/guide/essentials/list.md)
 - [事件处理](/docs/front/vue/guide/essentials/event-handling.md)
 - [表单输入绑定](/docs/front/vue/guide/essentials/forms.md)
-- [Untitled](/docs/front/vue/guide/essentials/watchers.md)
-- [Untitled](/docs/front/vue/guide/essentials/template-refs.md)
+- [侦听器](/docs/front/vue/guide/essentials/watchers.md)
+- [模板引用](/docs/front/vue/guide/essentials/template-refs.md)
 - [Untitled](/docs/front/vue/guide/essentials/component-basics.md)
 - [Untitled](/docs/front/vue/guide/essentials/lifecycle.md)
 
 ### Other
 
-- [Untitled](/docs/README.md)
 - [Untitled](/docs/examples/default.md)
+- [Untitled](/docs/README.md)
