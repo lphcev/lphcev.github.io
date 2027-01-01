@@ -29,10 +29,10 @@ My great project tagline
 - [表单输入绑定](/docs/front/vue/guide/essentials/forms.md)
 - [侦听器](/docs/front/vue/guide/essentials/watchers.md)
 - [模板引用](/docs/front/vue/guide/essentials/template-refs.md)
-- [Untitled](/docs/front/vue/guide/essentials/component-basics.md)
-- [Untitled](/docs/front/vue/guide/essentials/lifecycle.md)
+- [组件基础](/docs/front/vue/guide/essentials/component-basics.md)
+- [生命周期钩子](/docs/front/vue/guide/essentials/lifecycle.md)
 
 ### Other
 
-- [Untitled](/docs/examples/default.md)
 - [Untitled](/docs/README.md)
+- [Untitled](/docs/examples/default.md)

@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as a}from"./chunks/framework.DLK2DXH9.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"examples/default.md","filePath":"examples/default.md"}'),s={name:"examples/default.md"};function r(o,c,n,d,l,p){return t(),a("div")}const _=e(s,[["render",r]]);export{m as __pageData,_ as default};
