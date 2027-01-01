@@ -34,5 +34,5 @@ My great project tagline
 
 ### Other
 
-- [Untitled](/docs/README.md)
 - [Untitled](/docs/examples/default.md)
+- [Untitled](/docs/README.md)
